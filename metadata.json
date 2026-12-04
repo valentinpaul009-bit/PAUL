@@ -1,0 +1,6 @@
+{
+  "name": "Atelier Aurum — Studio de Beleza",
+  "description": "Sistema de agendamento online para studio de beleza com painel administrativo e envio de comprovante no WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
